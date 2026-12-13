@@ -20,6 +20,8 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 
 ## Decisions so far
 
+- [Build-vs-buy check](issues/01-build-vs-buy.md): build; CompanyCam is the closest match but is cloud only, priced per user, and has no Job guess or Evidence model. Keep it as the offline-behavior benchmark; consider a self-hosted store (Immich/WebDAV) underneath.
+
 ## Not yet specified
 
 - Operator sign-in and how a Company's phones get set up.
