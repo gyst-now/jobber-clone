@@ -25,6 +25,7 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 - [Offline capture and upload](issues/06-offline-capture-upload.md): app-private outbox, WorkManager uploads, tus resumable uploads to the Company's server, local copy deleted only after the server confirms; a PWA can't upload in the background on iOS and is weak on Android.
 - [What makes a Capture usable as draw evidence](issues/08-draw-evidence-requirements.md): no fixed photo standard; aim for Fannie Mae's bar (unaltered, provable from metadata and location, kept for the life of the loan). Capture in-app, hash on the phone, keep the original and metadata unchanged; 12 fields recorded per Capture.
 - [The generic CRM adapter](issues/10-generic-crm-adapter.md): a read-only, one-way Job feed (Customer, optional Contract, site address), polling first and webhooks optional; a six-call interface; GoHighLevel needs per-Company field mapping.
+- [How the app should take pictures](issues/02-how-app-takes-pictures.md): in-app camera only, no watching the camera folder; imports allowed but marked as Imported; the app opens onto the camera (plus a lock-screen shortcut and quick tile); voice and text notes are separate Captures that can link to one photo.
 
 ## Not yet specified
 
@@ -39,3 +40,4 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 - Quoting, scheduling, invoicing, payments: outside the capture-and-sync destination.
 - The polished demo build: follows this spec as its own effort.
 - iOS/iPadOS: Android only for now; may return as a later effort.
+- Video and drone footage: not essential for the MVP. Drone footage needs more thought in a later effort; drone stills can already come in as Imported Captures ([How the app should take pictures](issues/02-how-app-takes-pictures.md)).

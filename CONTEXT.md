@@ -40,6 +40,18 @@ _Avoid_: Integration, sync
 One photo, text note or voice note taken by an Operator in the field.
 _Avoid_: Media, upload, attachment, file
 
+**Live Capture**:
+A Capture taken through the app at the moment it happened, with its location and fingerprint recorded then.
+_Avoid_: Native capture, in-app photo
+
+**Imported Capture**:
+A Capture brought in from outside the app (another camera, a drone, an older photo), without capture-time location or fingerprint.
+_Avoid_: Upload, gallery photo
+
+**Linked note**:
+A voice or text note Capture that describes one particular photo Capture.
+_Avoid_: Caption, attachment, annotation
+
 **Job guess**:
 The app's automatic choice of which Job a Capture belongs to, shown to the Operator and correctable with a tap.
 _Avoid_: Classification, auto-tag
