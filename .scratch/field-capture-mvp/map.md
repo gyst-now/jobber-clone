@@ -21,6 +21,7 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 ## Decisions so far
 
 - [Build-vs-buy check](issues/01-build-vs-buy.md): build; CompanyCam is the closest match but is cloud only, priced per user, and has no Job guess or Evidence model. Keep it as the offline-behavior benchmark; consider a self-hosted store (Immich/WebDAV) underneath.
+- [What signals the Job guess can use](issues/03-job-guess-signals.md): one high-accuracy location fix at capture time, ranked against Job locations and narrowed to the Operator's assigned Jobs, falling back to the most recent Job; no geofencing or background location in the MVP.
 
 ## Not yet specified
 
