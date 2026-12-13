@@ -1,7 +1,7 @@
 # How the app should take pictures
 
 Type: grilling
-Status: open
+Status: claimed
 Blocked by: 
 
 ## Question
