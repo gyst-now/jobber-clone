@@ -24,6 +24,7 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 - [What signals the Job guess can use](issues/03-job-guess-signals.md): one high-accuracy location fix at capture time, ranked against Job locations and narrowed to the Operator's assigned Jobs, falling back to the most recent Job; no geofencing or background location in the MVP.
 - [Offline capture and upload](issues/06-offline-capture-upload.md): app-private outbox, WorkManager uploads, tus resumable uploads to the Company's server, local copy deleted only after the server confirms; a PWA can't upload in the background on iOS and is weak on Android.
 - [What makes a Capture usable as draw evidence](issues/08-draw-evidence-requirements.md): no fixed photo standard; aim for Fannie Mae's bar (unaltered, provable from metadata and location, kept for the life of the loan). Capture in-app, hash on the phone, keep the original and metadata unchanged; 12 fields recorded per Capture.
+- [The generic CRM adapter](issues/10-generic-crm-adapter.md): a read-only, one-way Job feed (Customer, optional Contract, site address), polling first and webhooks optional; a six-call interface; GoHighLevel needs per-Company field mapping.
 
 ## Not yet specified
 
