@@ -16,4 +16,4 @@ PWA: on Android, Background Sync works, but Background Fetch can't upload and st
 
 Unconfirmed: whether the tus Android/Java client is still maintained (GitHub and Maven Central couldn't be reached).
 
-Findings: branch `research/offline-capture-upload`, `.scratch/field-capture-mvp/research/offline-capture-upload.md` (commit c42e2fc).
+Findings: [`research/offline-capture-upload.md`](../research/offline-capture-upload.md).

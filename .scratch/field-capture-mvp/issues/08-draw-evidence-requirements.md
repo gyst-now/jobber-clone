@@ -16,4 +16,4 @@ So the app captures in-app only, never edits the original, hashes it on the phon
 
 Fields recorded at capture: Capture ID; Job ID plus the Job guess and whether the Operator corrected it; Operator and device IDs; UTC time with offset and the clock's source; GPS position, accuracy, altitude, fix time and provider, with a mock-location flag; distance from the Job site; compass heading and orientation; capture method (live; gallery imports flagged); on-phone SHA-256 of the original; the original file with its EXIF; media type and caption; server receipt time and hash-check result (an append-only custody log). Later options: a C2PA manifest signed with a device-bound key, and a trusted timestamp.
 
-Findings: branch `research/draw-evidence-requirements`, `.scratch/field-capture-mvp/research/draw-evidence-requirements.md` (commit 8f4d501).
+Findings: [`research/draw-evidence-requirements.md`](../research/draw-evidence-requirements.md).

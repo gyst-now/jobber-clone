@@ -12,4 +12,4 @@ Do existing products (CompanyCam, Jobber's own photo features, and similar job-p
 
 Build. No checked product fits well enough to skip building. CompanyCam comes closest: solid offline queued upload, an API with webhooks, and tags. But it costs about $37 per user per month, it's cloud only, and Operators pick the project by hand, so there's no Job guess and no Evidence model. Jobber's photos are weaker on every point and would mean adopting Jobber as the CRM. Self-hosted stores (Immich, WebDAV) have no concept of a Job, but one could sit underneath our own app. Keep CompanyCam as the benchmark for offline behavior.
 
-Findings: branch `research/build-vs-buy`, `.scratch/field-capture-mvp/research/build-vs-buy.md` (commit d038378).
+Findings: [`research/build-vs-buy.md`](../research/build-vs-buy.md).

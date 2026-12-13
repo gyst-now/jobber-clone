@@ -14,4 +14,4 @@ Make the Job guess at capture time, with the app in the foreground. Take one hig
 
 Open risk: from 2027-01-27, Play may require Android 17's location button for one-time location use in apps targeting API 37. Check this before picking a target SDK.
 
-Findings: branch `research/job-guess-signals`, `.scratch/field-capture-mvp/research/job-guess-signals.md` (commit a7aa545).
+Findings: [`research/job-guess-signals.md`](../research/job-guess-signals.md).

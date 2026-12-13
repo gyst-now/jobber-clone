@@ -22,4 +22,4 @@ Proposed interface: `describe()`, `testConnection(config)`, `listJobs(cursor?)`,
 
 Caveats: some Jobber, Housecall Pro and JobNimbus field names are unverified. GoHighLevel's webhook signing key changes on 2026-12-21.
 
-Findings: branch `research/generic-crm-adapter`, `.scratch/field-capture-mvp/research/generic-crm-adapter.md` (commit a016905).
+Findings: [`research/generic-crm-adapter.md`](../research/generic-crm-adapter.md).
