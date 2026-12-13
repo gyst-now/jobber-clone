@@ -11,3 +11,4 @@ Should Operators capture inside our own app's camera, note and voice screens, or
 ## Context
 
 - [What signals the Job guess can use](03-job-guess-signals.md): the guess relies on a location fix taken at capture time with the app open. Watching the camera folder would have to work from the photo's own location data, or a fix taken later.
+- [What makes a Capture usable as draw evidence](08-draw-evidence-requirements.md): evidence practice favors live in-app capture, hashed on the phone with the original never edited. Camera-roll files are weaker evidence, which counts against watching the camera folder.
