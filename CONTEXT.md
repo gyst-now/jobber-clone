@@ -30,6 +30,14 @@ _Avoid_: Project, agreement
 A unit of field work at a site, under a Contract; the thing every Capture belongs to.
 _Avoid_: Work order, ticket, visit
 
+**Crew**:
+The Operators assigned to a Job; a standing list, not a schedule.
+_Avoid_: Team, assignment, roster
+
+**Site pin**:
+The point on a map where a Job's work happens.
+_Avoid_: Geocode, job location, coordinates
+
 **Job source**:
 Where a Company's Jobs are defined: manual entry at the Office, or a CRM through a CRM adapter.
 _Avoid_: Integration, sync
@@ -55,6 +63,10 @@ _Avoid_: Caption, attachment, annotation
 **Job guess**:
 The app's automatic choice of which Job a Capture belongs to, shown to the Operator and correctable with a tap.
 _Avoid_: Classification, auto-tag
+
+**Unfiled**:
+Where a Capture waits when it can't be tied to any Job, until the Operator or the Office files it.
+_Avoid_: Inbox, unassigned, orphan
 
 **Evidence tag**:
 An Office-added link from a Capture to a draw line or punch-list item, marking it as proof.

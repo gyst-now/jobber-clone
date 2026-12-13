@@ -26,6 +26,7 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 - [What makes a Capture usable as draw evidence](issues/08-draw-evidence-requirements.md): no fixed photo standard; aim for Fannie Mae's bar (unaltered, provable from metadata and location, kept for the life of the loan). Capture in-app, hash on the phone, keep the original and metadata unchanged; 12 fields recorded per Capture.
 - [The generic CRM adapter](issues/10-generic-crm-adapter.md): a read-only, one-way Job feed (Customer, optional Contract, site address), polling first and webhooks optional; a six-call interface; GoHighLevel needs per-Company field mapping.
 - [How the app should take pictures](issues/02-how-app-takes-pictures.md): in-app camera only, no watching the camera folder; imports allowed but marked as Imported; the app opens onto the camera (plus a lock-screen shortcut and quick tile); voice and text notes are separate Captures that can link to one photo.
+- [How Operators are tied to Jobs](issues/04-operators-tied-to-jobs.md): optional Crew lists narrow the guess; the phone carries all active Jobs; an amber banner when Jobs are adjacent; Unfiled when far from every Job; corrections stick; the Office places Site pins, with an optional public geocoder.
 
 ## Not yet specified
 
@@ -34,6 +35,7 @@ A build-ready MVP spec for Android field capture: photos, text notes and voice n
 - Office screen for reviewing Captures and adding Evidence tags; draw and punch-list reports built from them.
 - Deploying and backing up a self-hosted Company installation.
 - CSV import of Jobs, if manual entry proves too slow.
+- Parcel boundaries (county GIS) as a Job's site area in place of a single Site pin, which may sharpen the Job guess on adjacent lots.
 
 ## Out of scope
 
