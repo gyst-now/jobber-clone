@@ -1,7 +1,7 @@
 # How Operators are tied to Jobs
 
 Type: grilling
-Status: open
+Status: claimed
 Blocked by: 03
 
 ## Question
