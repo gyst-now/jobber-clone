@@ -1,0 +1,35 @@
+# Field capture MVP
+
+Labels: wayfinder:map
+
+## Destination
+
+A build-ready MVP spec for Android field capture: photos, text notes and voice notes filed to the right Job automatically, uploaded reliably, and kept together in Office storage. Prototype tickets test the risky parts on a real phone along the way.
+
+## Notes
+
+- Domain: Field Capture. Use the terms in `CONTEXT.md` (Company, Customer, Operator, Office, Contract, Job, Job source, Capture, Job guess, Evidence tag).
+- Skills: grilling tickets call `grilling` + `domain-modeling`; prototype tickets call `prototype`; research tickets call `research`.
+- Product: GYST Now installs it for small contractor Companies; self-hostable, privacy-first, separate storage per Company.
+- Scope is field capture + Job sync only. The CRM (or manual entry) is where Jobs are defined.
+- Job guess is shown to the Operator in a banner and corrected with one tap; nothing is filed silently.
+- Office adds Evidence tags (draw line, punch-list item) after upload, not in the field.
+- Job source: Office-side manual entry is the baseline; CRMs connect through a generic adapter, no specific CRM assumed (GoHighLevel is a likely first).
+- Android first, but prefer choices that keep a later iPhone/iPad version cheap.
+- Buy options have been pricey and hard to customize for a Company in J's experience; build-vs-buy is a quick check, not a market study.
+
+## Decisions so far
+
+## Not yet specified
+
+- Operator sign-in and how a Company's phones get set up.
+- Voice note transcription, probably on the Company's own hardware.
+- Office screen for reviewing Captures and adding Evidence tags; draw and punch-list reports built from them.
+- Deploying and backing up a self-hosted Company installation.
+- CSV import of Jobs, if manual entry proves too slow.
+
+## Out of scope
+
+- Quoting, scheduling, invoicing, payments: outside the capture-and-sync destination.
+- The polished demo build: follows this spec as its own effort.
+- iOS/iPadOS: Android only for now; may return as a later effort.
